@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Python: module inventory</title>
+</head><body>
+
+<table class="heading">
+<tr class="heading-text decor">
+<td class="title">&nbsp;<br><strong class="title">inventory</strong></td>
+<td class="extra"><a href=".">index</a><br><a href="file:inventory.py">inventory.py</a></td></tr></table>
+    <p><span class="code">Облік&nbsp;техніки&nbsp;за&nbsp;унікальними&nbsp;інвентарними&nbsp;номерами.&nbsp;Ціни&nbsp;в&nbsp;цілих&nbsp;гривнях.</span></p>
+<p>
+<table class="section">
+<tr class="decor functions-decor heading-text">
+<td class="section-title" colspan=3>&nbsp;<br><strong class="bigsection">Functions</strong></td></tr>
+    
+<tr><td class="decor functions-decor"><span class="code">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span></td><td>&nbsp;</td>
+<td class="singlecolumn"><dl><dt><a name="-add"><strong>add</strong></a>(items: dict, code: str, price: int) -&gt; None</dt><dd><span class="code">Додати&nbsp;пристрій.&nbsp;Порожній&nbsp;або&nbsp;повторний&nbsp;номер&nbsp;і&nbsp;некоректна&nbsp;ціна&nbsp;спричиняють&nbsp;ValueError.</span></dd></dl>
+ <dl><dt><a name="-remove"><strong>remove</strong></a>(items: dict, code: str) -&gt; int</dt><dd><span class="code">Вилучити&nbsp;пристрій&nbsp;і&nbsp;повернути&nbsp;ціну.&nbsp;Невідомий&nbsp;номер&nbsp;спричиняє&nbsp;KeyError.</span></dd></dl>
+ <dl><dt><a name="-total"><strong>total</strong></a>(items: dict) -&gt; int</dt><dd><span class="code">Повернути&nbsp;сумарну&nbsp;вартість&nbsp;у&nbsp;гривнях&nbsp;або&nbsp;нуль&nbsp;для&nbsp;порожнього&nbsp;обліку.</span></dd></dl>
+</td></tr></table>
+</body></html>
