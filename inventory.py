@@ -7,3 +7,8 @@ def add(items: dict, code: str, price: int) -> None:
     if not code or code in items or type(price) is not int or price < 0:
         raise ValueError("Перевірте номер та ціну")
     items[code] = price
+
+
+def total(items: dict) -> int:
+    """Повернути сумарну вартість у гривнях або нуль для порожнього обліку."""
+    return sum(items.values())
