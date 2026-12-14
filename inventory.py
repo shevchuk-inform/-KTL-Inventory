@@ -12,3 +12,8 @@ def add(items: dict, code: str, price: int) -> None:
 def total(items: dict) -> int:
     """Повернути сумарну вартість у гривнях або нуль для порожнього обліку."""
     return sum(items.values())
+
+
+def remove(items: dict, code: str) -> int:
+    """Вилучити пристрій і повернути ціну. Невідомий номер спричиняє KeyError."""
+    return items.pop(code.strip())
